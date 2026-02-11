@@ -1,6 +1,6 @@
 # Amazon E-commerce SQL Project
 
-![Project Banner Placeholder]([https://github.com/ThafsheerMohammed/Amazon-Analysis/blob/main/amazon.png])
+![Project Banner Placeholder](https://github.com/ThafsheerMohammed/Amazon-Analysis/blob/main/amazon.png)
 
 Welcome to my SQL project, where I analyze real-time data from **Flipkart**! This project uses a dataset of **20,000+ sales records** and additional tables for payments, products, and shipping data to explore and analyze e-commerce transactions, product sales, and customer interactions. The project aims to solve business problems through SQL queries, helping Flipkart make informed decisions.
 
